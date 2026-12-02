@@ -1,0 +1,4 @@
+domain,classification,reason
+agt.p.360.cn,ad-list,on known ad/tracking server list
+ahacdn.me,ad-list,on known ad/tracking server list
+session-replay.browser-intake-datadoghq.com,ad-list,on known ad/tracking server list
