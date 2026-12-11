@@ -1,0 +1,23 @@
+{
+  "gemma4:31b-cloud": {
+    "total_batches": 1031,
+    "zero_flag_batches": 149,
+    "failed_batches": 123,
+    "category_counts": {
+      "Scams/Phishing": 2434,
+      "Gambling": 12416,
+      "Tracking/Analytics": 35,
+      "Typosquatting": 664,
+      "Cryptojacking": 83,
+      "Malware/C2": 364,
+      "Ads": 56,
+      "AI Deepfake/Impersonation": 104
+    }
+  },
+  "nemotron-3-super:cloud": {
+    "total_batches": 1031,
+    "zero_flag_batches": 1031,
+    "failed_batches": 1031,
+    "category_counts": {}
+  }
+}
