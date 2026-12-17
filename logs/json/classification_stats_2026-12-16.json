@@ -1,0 +1,32 @@
+{
+  "gemma4:31b-cloud": {
+    "total_batches": 1172,
+    "zero_flag_batches": 95,
+    "failed_batches": 0,
+    "category_counts": {
+      "Typosquatting": 756,
+      "Scams/Phishing": 3798,
+      "Gambling": 13153,
+      "Cryptojacking": 471,
+      "Ads": 144,
+      "Tracking/Analytics": 17,
+      "Malware/C2": 153,
+      "AI Deepfake/Impersonation": 54
+    }
+  },
+  "nemotron-3-super:cloud": {
+    "total_batches": 1172,
+    "zero_flag_batches": 694,
+    "failed_batches": 0,
+    "category_counts": {
+      "Gambling": 1175,
+      "Ads": 184,
+      "Scams/Phishing": 456,
+      "Tracking/Analytics": 94,
+      "Malware/C2": 48,
+      "Typosquatting": 60,
+      "Cryptojacking": 28,
+      "AI Deepfake/Impersonation": 8
+    }
+  }
+}
